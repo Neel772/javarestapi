@@ -17,7 +17,7 @@ public class EmployeeController {
     private EmployeeService employeeService;
 
     @GetMapping
-    public List<Employee> getSllEmployee(){
+    public List<Employee> getAllEmployee(){
         return employeeService.getAllEmployees();
     }
 

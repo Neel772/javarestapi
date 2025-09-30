@@ -18,6 +18,7 @@ public class Employee {
     private String firstName;
     private String lastName;
     private String email;
+    private String title;
 
     public Employee(){}
     public Employee(String firstName, String lastName, String email){
@@ -34,7 +35,7 @@ public class Employee {
         this.id = id;
     }
 
-    public String setFirstName() {
+    public String getFirstName() {
         return firstName;
     }
 
@@ -58,4 +59,11 @@ public class Employee {
         this.email = email;
     }
 
+    public String getTitle() {
+        return title;
+    }
+
+    public void setTitle(String title) {
+        this.title = title;
+    }
 }
